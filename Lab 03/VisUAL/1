@@ -1,0 +1,12 @@
+		mov		r0,#10
+		mov		r1,#5
+		
+		bl		Func
+		
+		lsl		r0,r0,#2
+		add		r1,r0,r1
+		
+Func
+		add		r0,r0,r1
+		sub		r0,r0,#3
+		mov		pc,lr
