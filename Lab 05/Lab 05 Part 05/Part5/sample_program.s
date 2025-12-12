@@ -1,0 +1,15 @@
+loadi 1 0x0A 
+loadi 4 0x0C 
+sll 4 1 0x02
+sra 4 4 0x01 
+srl 4 4 0x02 
+ror 4 4 0x02
+loadi 2 0x05 
+loadi 3 0x04 
+mult 2 2 3
+loadi 2 0x03 
+loadi 3 0x03
+mult 2 2 3
+bne 0x01 2 3
+mult 2 2 3
+mult 3 2 3

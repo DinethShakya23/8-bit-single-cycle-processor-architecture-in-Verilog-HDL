@@ -1,0 +1,11 @@
+loadi 4 0x05 
+loadi 5 0x03
+swi 4 0x00
+add 4 4 5
+swi 5 0x01
+lwi 6 0x00
+sub 5 4 5
+lwi 7 0x01
+loadi 2 0x01
+swd 6 2
+lwd 4 2 

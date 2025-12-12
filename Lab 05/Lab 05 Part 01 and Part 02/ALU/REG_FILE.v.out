@@ -1,0 +1,110 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_0000025b1237bcd0 .scope module, "REG_FILE" "REG_FILE" 2 6;
+ .timescale 0 0;
+    .port_info 0 /INPUT 8 "IN";
+    .port_info 1 /OUTPUT 8 "OUT1";
+    .port_info 2 /OUTPUT 8 "OUT2";
+    .port_info 3 /INPUT 3 "INADDRESS";
+    .port_info 4 /INPUT 3 "OUT1ADDRESS";
+    .port_info 5 /INPUT 3 "OUT2ADDRESS";
+    .port_info 6 /INPUT 1 "WRITE";
+    .port_info 7 /INPUT 1 "CLK";
+    .port_info 8 /INPUT 1 "RESET";
+o0000025b12276f98 .functor BUFZ 1, C4<z>; HiZ drive
+v0000025b12242720_0 .net "CLK", 0 0, o0000025b12276f98;  0 drivers
+o0000025b12276fc8 .functor BUFZ 8, C4<zzzzzzzz>; HiZ drive
+v0000025b122744a0_0 .net "IN", 7 0, o0000025b12276fc8;  0 drivers
+o0000025b12276ff8 .functor BUFZ 3, C4<zzz>; HiZ drive
+v0000025b12274540_0 .net "INADDRESS", 2 0, o0000025b12276ff8;  0 drivers
+v0000025b122745e0_0 .var "OUT1", 7 0;
+o0000025b12277058 .functor BUFZ 3, C4<zzz>; HiZ drive
+v0000025b12274680_0 .net "OUT1ADDRESS", 2 0, o0000025b12277058;  0 drivers
+v0000025b12274720_0 .var "OUT2", 7 0;
+o0000025b122770b8 .functor BUFZ 3, C4<zzz>; HiZ drive
+v0000025b122b8010_0 .net "OUT2ADDRESS", 2 0, o0000025b122770b8;  0 drivers
+o0000025b122770e8 .functor BUFZ 1, C4<z>; HiZ drive
+v0000025b122b80b0_0 .net "RESET", 0 0, o0000025b122770e8;  0 drivers
+o0000025b12277118 .functor BUFZ 1, C4<z>; HiZ drive
+v0000025b122b8150_0 .net "WRITE", 0 0, o0000025b12277118;  0 drivers
+v0000025b122b8280_0 .var/i "i", 31 0;
+v0000025b122b8320 .array "registers", 0 7, 7 0;
+v0000025b122b8320_0 .array/port v0000025b122b8320, 0;
+v0000025b122b8320_1 .array/port v0000025b122b8320, 1;
+v0000025b122b8320_2 .array/port v0000025b122b8320, 2;
+E_0000025b12276a70/0 .event anyedge, v0000025b12274680_0, v0000025b122b8320_0, v0000025b122b8320_1, v0000025b122b8320_2;
+v0000025b122b8320_3 .array/port v0000025b122b8320, 3;
+v0000025b122b8320_4 .array/port v0000025b122b8320, 4;
+v0000025b122b8320_5 .array/port v0000025b122b8320, 5;
+v0000025b122b8320_6 .array/port v0000025b122b8320, 6;
+E_0000025b12276a70/1 .event anyedge, v0000025b122b8320_3, v0000025b122b8320_4, v0000025b122b8320_5, v0000025b122b8320_6;
+v0000025b122b8320_7 .array/port v0000025b122b8320, 7;
+E_0000025b12276a70/2 .event anyedge, v0000025b122b8320_7, v0000025b122b8010_0;
+E_0000025b12276a70 .event/or E_0000025b12276a70/0, E_0000025b12276a70/1, E_0000025b12276a70/2;
+E_0000025b12276070 .event posedge, v0000025b12242720_0;
+    .scope S_0000025b1237bcd0;
+T_0 ;
+    %wait E_0000025b12276070;
+    %load/vec4 v0000025b122b80b0_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.0, 8;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v0000025b122b8280_0, 0, 32;
+T_0.2 ;
+    %load/vec4 v0000025b122b8280_0;
+    %cmpi/s 8, 0, 32;
+    %jmp/0xz T_0.3, 5;
+    %pushi/vec4 0, 0, 8;
+    %ix/getv/s 3, v0000025b122b8280_0;
+    %ix/load 4, 0, 0; Constant delay
+    %assign/vec4/a/d v0000025b122b8320, 0, 4;
+    %load/vec4 v0000025b122b8280_0;
+    %addi 1, 0, 32;
+    %store/vec4 v0000025b122b8280_0, 0, 32;
+    %jmp T_0.2;
+T_0.3 ;
+    %jmp T_0.1;
+T_0.0 ;
+    %load/vec4 v0000025b122b8150_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.4, 8;
+    %delay 1, 0;
+    %load/vec4 v0000025b122744a0_0;
+    %load/vec4 v0000025b12274540_0;
+    %pad/u 5;
+    %ix/vec4 3;
+    %ix/load 4, 0, 0; Constant delay
+    %assign/vec4/a/d v0000025b122b8320, 0, 4;
+T_0.4 ;
+T_0.1 ;
+    %jmp T_0;
+    .thread T_0;
+    .scope S_0000025b1237bcd0;
+T_1 ;
+    %wait E_0000025b12276a70;
+    %delay 2, 0;
+    %load/vec4 v0000025b12274680_0;
+    %pad/u 5;
+    %ix/vec4 4;
+    %load/vec4a v0000025b122b8320, 4;
+    %assign/vec4 v0000025b122745e0_0, 0;
+    %delay 2, 0;
+    %load/vec4 v0000025b122b8010_0;
+    %pad/u 5;
+    %ix/vec4 4;
+    %load/vec4a v0000025b122b8320, 4;
+    %assign/vec4 v0000025b12274720_0, 0;
+    %jmp T_1;
+    .thread T_1, $push;
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "REG_FILE.v";

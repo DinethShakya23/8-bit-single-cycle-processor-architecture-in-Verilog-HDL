@@ -1,0 +1,94 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 10;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_00000260addeb9a0 .scope module, "pc" "pc" 2 6;
+ .timescale -9 -10;
+    .port_info 0 /INPUT 32 "PC_TO";
+    .port_info 1 /INPUT 1 "RESET";
+    .port_info 2 /INPUT 1 "CLK";
+    .port_info 3 /OUTPUT 32 "PC";
+    .port_info 4 /OUTPUT 32 "PC_NEXT";
+    .port_info 5 /INPUT 1 "HOLD";
+o00000260ade370a8 .functor BUFZ 1, C4<z>; HiZ drive
+v00000260added800_0 .net "CLK", 0 0, o00000260ade370a8;  0 drivers
+o00000260ade370d8 .functor BUFZ 1, C4<z>; HiZ drive
+v00000260added8a0_0 .net "HOLD", 0 0, o00000260ade370d8;  0 drivers
+v00000260adde6c10_0 .var "PC", 31 0;
+v00000260adde6cb0_0 .var "PC_DO", 31 0;
+v00000260adde6d50_0 .var "PC_HOLD", 31 0;
+v00000260adde6df0_0 .net "PC_NEXT", 31 0, L_00000260ade32d10;  1 drivers
+o00000260ade37168 .functor BUFZ 32, C4<zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz>; HiZ drive
+v00000260adde6e90_0 .net "PC_TO", 31 0, o00000260ade37168;  0 drivers
+o00000260ade37198 .functor BUFZ 1, C4<z>; HiZ drive
+v00000260adde6f30_0 .net "RESET", 0 0, o00000260ade37198;  0 drivers
+E_00000260ade25290 .event posedge, v00000260added800_0;
+E_00000260ade25350 .event posedge, v00000260added8a0_0;
+E_00000260ade252d0 .event negedge, v00000260added8a0_0;
+E_00000260ade24d90/0 .event anyedge, v00000260adde6e90_0;
+E_00000260ade24d90/1 .event posedge, v00000260added800_0;
+E_00000260ade24d90 .event/or E_00000260ade24d90/0, E_00000260ade24d90/1;
+S_00000260added530 .scope module, "pc_adder" "pc_add" 2 19, 2 51 0, S_00000260addeb9a0;
+ .timescale -9 -10;
+    .port_info 0 /INPUT 32 "PC";
+    .port_info 1 /OUTPUT 32 "adder_out";
+v00000260adde99f0_0 .net "PC", 31 0, v00000260adde6c10_0;  1 drivers
+L_00000260ade7b838 .functor BUFT 1, C4<00000000000000000000000000000100>, C4<0>, C4<0>, C4<0>;
+v00000260added6c0_0 .net/2u *"_ivl_0", 31 0, L_00000260ade7b838;  1 drivers
+v00000260added760_0 .net "adder_out", 31 0, L_00000260ade32d10;  alias, 1 drivers
+L_00000260ade32d10 .delay 32 (10,10,10) L_00000260ade32d10/d;
+L_00000260ade32d10/d .arith/sum 32, v00000260adde6c10_0, L_00000260ade7b838;
+    .scope S_00000260addeb9a0;
+T_0 ;
+    %wait E_00000260ade24d90;
+    %load/vec4 v00000260adde6e90_0;
+    %store/vec4 v00000260adde6cb0_0, 0, 32;
+    %jmp T_0;
+    .thread T_0;
+    .scope S_00000260addeb9a0;
+T_1 ;
+    %wait E_00000260ade252d0;
+    %load/vec4 v00000260adde6d50_0;
+    %store/vec4 v00000260adde6cb0_0, 0, 32;
+    %jmp T_1;
+    .thread T_1;
+    .scope S_00000260addeb9a0;
+T_2 ;
+    %wait E_00000260ade25350;
+    %load/vec4 v00000260adde6c10_0;
+    %store/vec4 v00000260adde6d50_0, 0, 32;
+    %jmp T_2;
+    .thread T_2;
+    .scope S_00000260addeb9a0;
+T_3 ;
+    %wait E_00000260ade25290;
+    %delay 0, 0;
+    %load/vec4 v00000260adde6f30_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_3.0, 8;
+    %delay 10, 0;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v00000260adde6c10_0, 0, 32;
+    %jmp T_3.1;
+T_3.0 ;
+    %load/vec4 v00000260added8a0_0;
+    %inv;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_3.2, 8;
+    %delay 10, 0;
+    %load/vec4 v00000260adde6cb0_0;
+    %store/vec4 v00000260adde6c10_0, 0, 32;
+T_3.2 ;
+T_3.1 ;
+    %jmp T_3;
+    .thread T_3;
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "pc.v";

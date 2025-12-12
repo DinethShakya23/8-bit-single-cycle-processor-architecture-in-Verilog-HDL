@@ -1,0 +1,71 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Tue Jun 18 09:42:50 2024
+[*]
+[dumpfile] "C:\Users\acer\Desktop\SEM 4\CO224-2024  Computer Architecture\new\CO224-Labs-master\part 2\cpu_wavedata.vcd"
+[dumpfile_mtime] "Tue Jun 18 08:00:54 2024"
+[dumpfile_size] 78676
+[savefile] "C:\Users\acer\Desktop\SEM 4\CO224-2024  Computer Architecture\new\CO224-Labs-master\part 2\new.gtkw"
+[timestart] 272460
+[size] 1536 793
+[pos] -139 -139
+*-12.000000 583000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] cpu_tb.
+[treeopen] cpu_tb.mycpu.
+[sst_width] 197
+[signals_width] 206
+[sst_expanded] 1
+[sst_vpaned_height] 221
+@28
+cpu_tb.CLK
+cpu_tb.INSTRUCTION[31:0]
+@200
+-
+@22
+cpu_tb.mycpu.Reg_File.\registers[0][7:0]
+cpu_tb.mycpu.Reg_File.\registers[1][7:0]
+cpu_tb.mycpu.Reg_File.\registers[2][7:0]
+cpu_tb.mycpu.Reg_File.\registers[3][7:0]
+cpu_tb.mycpu.Reg_File.\registers[4][7:0]
+cpu_tb.mycpu.Reg_File.\registers[5][7:0]
+cpu_tb.mycpu.Reg_File.\registers[6][7:0]
+@200
+-
+@28
+cpu_tb.cache.\dataArray[0][31:0]
+@24
+cpu_tb.cache.write_data[7:0]
+@28
+cpu_tb.cache.dirty
+cpu_tb.cache.cache_index[2:0]
+cpu_tb.cache.cache_offset[1:0]
+cpu_tb.cache.tagArray_val[2:0]
+cpu_tb.cache.block_tag[2:0]
+cpu_tb.cache.block_data[31:0]
+cpu_tb.cache.valid
+@29
+cpu_tb.cache.tag_match
+@28
+cpu_tb.cache.hit
+@200
+-
+@28
+mycpu.BUSYWAIT
+cpu_tb.cache.state[2:0]
+@c00028
+cpu_tb.cache.next_state[2:0]
+@28
+(0)cpu_tb.cache.next_state[2:0]
+(1)cpu_tb.cache.next_state[2:0]
+(2)cpu_tb.cache.next_state[2:0]
+@1401200
+-group_end
+@200
+-
+@22
+cpu_tb.mydata_memory.\memory_array[0][7:0]
+cpu_tb.mydata_memory.\memory_array[1][7:0]
+cpu_tb.mydata_memory.\memory_array[2][7:0]
+cpu_tb.mydata_memory.\memory_array[20][7:0]
+[pattern_trace] 1
+[pattern_trace] 0

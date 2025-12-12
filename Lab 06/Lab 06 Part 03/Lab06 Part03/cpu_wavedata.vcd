@@ -1,0 +1,5736 @@
+$date
+	Wed Jun 26 10:31:45 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	100ps
+$end
+$scope module cpu_tb $end
+$scope module myicache $end
+$var reg 128 ! \cacheData[0] [127:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module myicache $end
+$var reg 128 " \cacheData[1] [127:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module myicache $end
+$var reg 128 # \cacheData[2] [127:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module myicache $end
+$var reg 128 $ \cacheData[3] [127:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module myicache $end
+$var reg 128 % \cacheData[4] [127:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module myicache $end
+$var reg 128 & \cacheData[5] [127:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module myicache $end
+$var reg 128 ' \cacheData[6] [127:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module myicache $end
+$var reg 128 ( \cacheData[7] [127:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ) \memory_array[0] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 * \memory_array[1] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 + \memory_array[2] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 , \memory_array[3] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 - \memory_array[4] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 . \memory_array[5] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 / \memory_array[6] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 0 \memory_array[7] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 1 \memory_array[8] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 2 \memory_array[9] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 3 \memory_array[10] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 4 \memory_array[11] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 5 \memory_array[12] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 6 \memory_array[13] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 7 \memory_array[14] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 8 \memory_array[15] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 9 \memory_array[16] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 : \memory_array[17] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ; \memory_array[18] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 < \memory_array[19] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 = \memory_array[20] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 > \memory_array[21] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ? \memory_array[22] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 @ \memory_array[23] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 A \memory_array[24] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 B \memory_array[25] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 C \memory_array[26] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 D \memory_array[27] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 E \memory_array[28] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 F \memory_array[29] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 G \memory_array[30] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 H \memory_array[31] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 I \memory_array[32] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 J \memory_array[33] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 K \memory_array[34] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 L \memory_array[35] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 M \memory_array[36] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 N \memory_array[37] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 O \memory_array[38] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 P \memory_array[39] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 Q \memory_array[40] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 R \memory_array[41] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 S \memory_array[42] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 T \memory_array[43] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 U \memory_array[44] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 V \memory_array[45] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 W \memory_array[46] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 X \memory_array[47] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 Y \memory_array[48] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 Z \memory_array[49] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 [ \memory_array[50] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 \ \memory_array[51] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ] \memory_array[52] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ^ \memory_array[53] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 _ \memory_array[54] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ` \memory_array[55] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 a \memory_array[56] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 b \memory_array[57] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 c \memory_array[58] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 d \memory_array[59] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 e \memory_array[60] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 f \memory_array[61] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 g \memory_array[62] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 h \memory_array[63] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 i \memory_array[64] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 j \memory_array[65] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 k \memory_array[66] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 l \memory_array[67] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 m \memory_array[68] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 n \memory_array[69] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 o \memory_array[70] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 p \memory_array[71] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 q \memory_array[72] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 r \memory_array[73] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 s \memory_array[74] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 t \memory_array[75] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 u \memory_array[76] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 v \memory_array[77] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 w \memory_array[78] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 x \memory_array[79] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 y \memory_array[80] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 z \memory_array[81] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 { \memory_array[82] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 | \memory_array[83] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 } \memory_array[84] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ~ \memory_array[85] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 !" \memory_array[86] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 "" \memory_array[87] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 #" \memory_array[88] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 $" \memory_array[89] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 %" \memory_array[90] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 &" \memory_array[91] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 '" \memory_array[92] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 (" \memory_array[93] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 )" \memory_array[94] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 *" \memory_array[95] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 +" \memory_array[96] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ," \memory_array[97] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 -" \memory_array[98] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ." \memory_array[99] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 /" \memory_array[100] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 0" \memory_array[101] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 1" \memory_array[102] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 2" \memory_array[103] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 3" \memory_array[104] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 4" \memory_array[105] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 5" \memory_array[106] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 6" \memory_array[107] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 7" \memory_array[108] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 8" \memory_array[109] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 9" \memory_array[110] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 :" \memory_array[111] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ;" \memory_array[112] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 <" \memory_array[113] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 =" \memory_array[114] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 >" \memory_array[115] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ?" \memory_array[116] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 @" \memory_array[117] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 A" \memory_array[118] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 B" \memory_array[119] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 C" \memory_array[120] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 D" \memory_array[121] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 E" \memory_array[122] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 F" \memory_array[123] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 G" \memory_array[124] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 H" \memory_array[125] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 I" \memory_array[126] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 J" \memory_array[127] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 K" \memory_array[128] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 L" \memory_array[129] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 M" \memory_array[130] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 N" \memory_array[131] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 O" \memory_array[132] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 P" \memory_array[133] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 Q" \memory_array[134] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 R" \memory_array[135] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 S" \memory_array[136] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 T" \memory_array[137] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 U" \memory_array[138] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 V" \memory_array[139] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 W" \memory_array[140] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 X" \memory_array[141] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 Y" \memory_array[142] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 Z" \memory_array[143] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 [" \memory_array[144] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 \" \memory_array[145] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ]" \memory_array[146] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ^" \memory_array[147] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 _" \memory_array[148] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 `" \memory_array[149] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 a" \memory_array[150] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 b" \memory_array[151] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 c" \memory_array[152] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 d" \memory_array[153] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 e" \memory_array[154] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 f" \memory_array[155] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 g" \memory_array[156] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 h" \memory_array[157] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 i" \memory_array[158] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 j" \memory_array[159] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 k" \memory_array[160] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 l" \memory_array[161] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 m" \memory_array[162] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 n" \memory_array[163] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 o" \memory_array[164] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 p" \memory_array[165] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 q" \memory_array[166] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 r" \memory_array[167] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 s" \memory_array[168] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 t" \memory_array[169] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 u" \memory_array[170] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 v" \memory_array[171] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 w" \memory_array[172] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 x" \memory_array[173] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 y" \memory_array[174] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 z" \memory_array[175] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 {" \memory_array[176] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 |" \memory_array[177] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 }" \memory_array[178] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ~" \memory_array[179] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 !# \memory_array[180] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 "# \memory_array[181] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ## \memory_array[182] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 $# \memory_array[183] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 %# \memory_array[184] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 &# \memory_array[185] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 '# \memory_array[186] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 (# \memory_array[187] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 )# \memory_array[188] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 *# \memory_array[189] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 +# \memory_array[190] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ,# \memory_array[191] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 -# \memory_array[192] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 .# \memory_array[193] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 /# \memory_array[194] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 0# \memory_array[195] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 1# \memory_array[196] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 2# \memory_array[197] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 3# \memory_array[198] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 4# \memory_array[199] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 5# \memory_array[200] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 6# \memory_array[201] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 7# \memory_array[202] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 8# \memory_array[203] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 9# \memory_array[204] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 :# \memory_array[205] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ;# \memory_array[206] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 <# \memory_array[207] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 =# \memory_array[208] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ># \memory_array[209] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ?# \memory_array[210] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 @# \memory_array[211] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 A# \memory_array[212] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 B# \memory_array[213] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 C# \memory_array[214] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 D# \memory_array[215] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 E# \memory_array[216] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 F# \memory_array[217] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 G# \memory_array[218] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 H# \memory_array[219] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 I# \memory_array[220] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 J# \memory_array[221] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 K# \memory_array[222] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 L# \memory_array[223] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 M# \memory_array[224] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 N# \memory_array[225] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 O# \memory_array[226] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 P# \memory_array[227] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 Q# \memory_array[228] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 R# \memory_array[229] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 S# \memory_array[230] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 T# \memory_array[231] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 U# \memory_array[232] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 V# \memory_array[233] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 W# \memory_array[234] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 X# \memory_array[235] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 Y# \memory_array[236] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 Z# \memory_array[237] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 [# \memory_array[238] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 \# \memory_array[239] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ]# \memory_array[240] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 ^# \memory_array[241] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 _# \memory_array[242] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 `# \memory_array[243] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 a# \memory_array[244] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 b# \memory_array[245] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 c# \memory_array[246] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 d# \memory_array[247] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 e# \memory_array[248] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 f# \memory_array[249] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 g# \memory_array[250] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 h# \memory_array[251] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 i# \memory_array[252] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 j# \memory_array[253] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 k# \memory_array[254] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydata_memory $end
+$var reg 8 l# \memory_array[255] [7:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydcashe $end
+$var reg 32 m# \cache_data[0] [31:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydcashe $end
+$var reg 32 n# \cache_data[1] [31:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydcashe $end
+$var reg 32 o# \cache_data[2] [31:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydcashe $end
+$var reg 32 p# \cache_data[3] [31:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydcashe $end
+$var reg 32 q# \cache_data[4] [31:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydcashe $end
+$var reg 32 r# \cache_data[5] [31:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydcashe $end
+$var reg 32 s# \cache_data[6] [31:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mydcashe $end
+$var reg 32 t# \cache_data[7] [31:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$var wire 1 u# BUSYWAIT $end
+$var wire 8 v# WRITEDATA [7:0] $end
+$var wire 1 w# WRITE $end
+$var wire 128 x# READINST [127:0] $end
+$var wire 8 y# READDATA [7:0] $end
+$var wire 1 z# READ $end
+$var wire 32 {# PC [31:0] $end
+$var wire 32 |# MEM_WRITEDATA [31:0] $end
+$var wire 1 }# MEM_WRITE $end
+$var wire 32 ~# MEM_READATA [31:0] $end
+$var wire 1 !$ MEM_READ $end
+$var wire 1 "$ MEM_BUSYWAIT $end
+$var wire 6 #$ MEM_ADDRESS [5:0] $end
+$var wire 32 $$ INSTRUCTION [31:0] $end
+$var wire 1 %$ INSCACHE_BUSYWAIT $end
+$var wire 1 &$ IMEM_READ $end
+$var wire 1 '$ IMEM_BUSYWAIT $end
+$var wire 6 ($ IADDRESS [5:0] $end
+$var wire 1 )$ DCACHE_BUSYWAIT $end
+$var wire 8 *$ ADDRESS [7:0] $end
+$var reg 1 +$ CLK $end
+$var reg 1 ,$ RESET $end
+$scope module mycpu $end
+$var wire 8 -$ ADDRESS [7:0] $end
+$var wire 1 u# BUSYWAIT $end
+$var wire 1 +$ CLK $end
+$var wire 1 .$ PCSELECT $end
+$var wire 1 ,$ RESET $end
+$var wire 8 /$ WRITEDATA [7:0] $end
+$var wire 1 0$ ZERO $end
+$var wire 1 1$ WRITEENABLE $end
+$var wire 1 w# WRITE $end
+$var wire 1 2$ WIRE1 $end
+$var wire 1 3$ REVERSE $end
+$var wire 8 4$ REGOUT2 [7:0] $end
+$var wire 8 5$ REGOUT1 [7:0] $end
+$var wire 8 6$ READDATA [7:0] $end
+$var wire 1 z# READ $end
+$var wire 32 7$ PC_TARGET [31:0] $end
+$var wire 32 8$ PC_NEXT [31:0] $end
+$var wire 32 9$ PC_4 [31:0] $end
+$var wire 32 :$ PC [31:0] $end
+$var wire 8 ;$ OPCODE [7:0] $end
+$var wire 1 <$ MUXSELECT3 $end
+$var wire 1 =$ MUXSELECT2 $end
+$var wire 1 >$ MUXSELECT1 $end
+$var wire 8 ?$ MUXOUT2 [7:0] $end
+$var wire 8 @$ MUXOUT1 [7:0] $end
+$var wire 1 A$ JUMP $end
+$var wire 32 B$ INSTRUCTION [31:0] $end
+$var wire 8 C$ IN [7:0] $end
+$var wire 8 D$ IMMEDIATE [7:0] $end
+$var wire 1 E$ HOLD $end
+$var wire 8 F$ COMPOUT [7:0] $end
+$var wire 2 G$ BRANCH [1:0] $end
+$var wire 8 H$ ALURESULT [7:0] $end
+$var wire 8 I$ ALUOUT [7:0] $end
+$var wire 3 J$ ALUOP [2:0] $end
+$var wire 8 K$ ALUIN1 [7:0] $end
+$scope module Alu $end
+$var wire 8 L$ sra_result [7:0] $end
+$var wire 8 M$ sl_result [7:0] $end
+$var wire 8 N$ ror_result [7:0] $end
+$var wire 8 O$ or_result [7:0] $end
+$var wire 8 P$ mult_result [7:0] $end
+$var wire 8 Q$ forward_result [7:0] $end
+$var wire 8 R$ and_result [7:0] $end
+$var wire 8 S$ add_result [7:0] $end
+$var wire 1 0$ ZERO $end
+$var wire 3 T$ SELECT [0:2] $end
+$var wire 8 U$ RESULT [7:0] $end
+$var wire 8 V$ DATA2 [7:0] $end
+$var wire 8 W$ DATA1 [7:0] $end
+$upscope $end
+$scope module Control_Unit $end
+$var wire 1 u# BUSYWAIT $end
+$var wire 1 E$ HOLD $end
+$var wire 8 X$ OPCODE [7:0] $end
+$var reg 3 Y$ ALUOP [2:0] $end
+$var reg 2 Z$ BRANCH [1:0] $end
+$var reg 1 >$ COMP_SELECT $end
+$var reg 1 =$ IMMEDIATE_SELECT $end
+$var reg 1 A$ JUMP $end
+$var reg 1 <$ MEM_SELECT $end
+$var reg 1 z# READ $end
+$var reg 1 3$ REVERSE $end
+$var reg 1 w# WRITE $end
+$var reg 1 1$ WRITEENABLE $end
+$upscope $end
+$scope module MUX3 $end
+$var wire 1 <$ SELECT $end
+$var wire 8 [$ DATA2 [7:0] $end
+$var wire 8 \$ DATA1 [7:0] $end
+$var reg 8 ]$ OUTPUT [7:0] $end
+$upscope $end
+$scope module Mux1 $end
+$var wire 1 >$ SELECT $end
+$var wire 8 ^$ DATA2 [7:0] $end
+$var wire 8 _$ DATA1 [7:0] $end
+$var reg 8 `$ OUTPUT [7:0] $end
+$upscope $end
+$scope module Mux2 $end
+$var wire 8 a$ DATA1 [7:0] $end
+$var wire 8 b$ DATA2 [7:0] $end
+$var wire 1 =$ SELECT $end
+$var reg 8 c$ OUTPUT [7:0] $end
+$upscope $end
+$scope module Mux3 $end
+$var wire 1 .$ SELECT $end
+$var wire 32 d$ DATA2 [31:0] $end
+$var wire 32 e$ DATA1 [31:0] $end
+$var reg 32 f$ OUTPUT [31:0] $end
+$upscope $end
+$scope module MuxBranch $end
+$var wire 1 0$ DATA1 $end
+$var wire 2 g$ SELECT [1:0] $end
+$var reg 1 2$ OUTPUT $end
+$upscope $end
+$scope module Pc $end
+$var wire 1 +$ CLK $end
+$var wire 1 E$ HOLD $end
+$var wire 32 h$ PC_TO [31:0] $end
+$var wire 1 ,$ RESET $end
+$var wire 32 i$ PC_NEXT [31:0] $end
+$var reg 32 j$ PC [31:0] $end
+$var reg 32 k$ PC_DO [31:0] $end
+$var reg 32 l$ PC_HOLD [31:0] $end
+$upscope $end
+$scope module Pc_Adder $end
+$var wire 32 m$ DATA1 [31:0] $end
+$var wire 8 n$ DATA2 [7:0] $end
+$var wire 32 o$ RESULT [31:0] $end
+$upscope $end
+$scope module Reg_File $end
+$var wire 1 +$ CLK $end
+$var wire 8 p$ IN [7:0] $end
+$var wire 3 q$ INADDRESS [2:0] $end
+$var wire 8 r$ OUT1 [7:0] $end
+$var wire 3 s$ OUT1ADDRESS [2:0] $end
+$var wire 8 t$ OUT2 [7:0] $end
+$var wire 3 u$ OUT2ADDRESS [2:0] $end
+$var wire 1 ,$ RESET $end
+$var wire 1 1$ WRITE $end
+$upscope $end
+$scope module Revers1 $end
+$var wire 8 v$ DATA [7:0] $end
+$var wire 1 3$ SELECT $end
+$var reg 8 w$ OUTPUT [7:0] $end
+$upscope $end
+$scope module Revers2 $end
+$var wire 8 x$ DATA [7:0] $end
+$var wire 1 3$ SELECT $end
+$var reg 8 y$ OUTPUT [7:0] $end
+$upscope $end
+$scope module Two_Com $end
+$var wire 8 z$ DATA [7:0] $end
+$var wire 8 {$ OUT [7:0] $end
+$upscope $end
+$upscope $end
+$scope module mydata_memory $end
+$var wire 1 +$ clock $end
+$var wire 1 ,$ reset $end
+$var wire 32 |$ writedata [31:0] $end
+$var wire 1 }# write $end
+$var wire 1 !$ read $end
+$var wire 6 }$ address [5:0] $end
+$var reg 1 "$ busywait $end
+$var reg 1 ~$ readaccess $end
+$var reg 32 !% readdata [31:0] $end
+$var reg 1 "% writeaccess $end
+$scope begin $ivl_for_loop5 $end
+$var integer 32 #% i [31:0] $end
+$upscope $end
+$scope begin $ivl_for_loop6 $end
+$var integer 32 $% i [31:0] $end
+$upscope $end
+$upscope $end
+$scope module mydcashe $end
+$var wire 8 %% address [7:0] $end
+$var wire 32 &% block_data [31:0] $end
+$var wire 3 '% block_tag [2:0] $end
+$var wire 1 +$ clock $end
+$var wire 1 (% dirty $end
+$var wire 1 )% hit $end
+$var wire 1 "$ mem_busywait $end
+$var wire 32 *% mem_readdata [31:0] $end
+$var wire 1 z# read $end
+$var wire 1 ,$ reset $end
+$var wire 1 +% valid $end
+$var wire 1 w# write $end
+$var wire 8 ,% writedata [7:0] $end
+$var wire 3 -% tag [2:0] $end
+$var wire 2 .% offset [1:0] $end
+$var wire 3 /% index [2:0] $end
+$var parameter 3 0% IDLE $end
+$var parameter 3 1% MEM_READ $end
+$var parameter 3 2% MEM_WRITE $end
+$var reg 1 )$ busywait $end
+$var reg 6 3% mem_address [5:0] $end
+$var reg 1 !$ mem_read $end
+$var reg 1 }# mem_write $end
+$var reg 32 4% mem_writedata [31:0] $end
+$var reg 3 5% next_state [2:0] $end
+$var reg 8 6% readdata [7:0] $end
+$var reg 3 7% state [2:0] $end
+$var reg 1 8% tagMatch $end
+$var integer 32 9% i [31:0] $end
+$upscope $end
+$scope module myicache $end
+$var wire 128 :% blk_data [127:0] $end
+$var wire 3 ;% blk_tag [2:0] $end
+$var wire 1 +$ clk $end
+$var wire 1 <% is_hit $end
+$var wire 1 =% is_valid $end
+$var wire 32 >% program_counter [31:0] $end
+$var wire 1 ,$ rst $end
+$var wire 3 ?% tg [2:0] $end
+$var wire 2 @% off [1:0] $end
+$var wire 128 A% mem_readdata [127:0] $end
+$var wire 1 '$ mem_bsywait $end
+$var wire 3 B% idx [2:0] $end
+$var parameter 1 C% IDLE_STATE $end
+$var parameter 1 D% READ_STATE $end
+$var reg 1 %$ bsywait $end
+$var reg 1 E% curr_state $end
+$var reg 32 F% instr [31:0] $end
+$var reg 6 G% mem_address [5:0] $end
+$var reg 1 &$ mem_read $end
+$var reg 1 H% next_state $end
+$var reg 1 I% tagMatch $end
+$var integer 32 J% i [31:0] $end
+$upscope $end
+$scope module myinstruction_memory $end
+$var wire 6 K% address [5:0] $end
+$var wire 1 +$ clock $end
+$var wire 1 &$ read $end
+$var reg 1 '$ busywait $end
+$var reg 1 L% readaccess $end
+$var reg 128 M% readinst [127:0] $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mycpu $end
+$scope module Reg_File $end
+$var reg 8 N% \registers[0] [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mycpu $end
+$scope module Reg_File $end
+$var reg 8 O% \registers[1] [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mycpu $end
+$scope module Reg_File $end
+$var reg 8 P% \registers[2] [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mycpu $end
+$scope module Reg_File $end
+$var reg 8 Q% \registers[3] [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mycpu $end
+$scope module Reg_File $end
+$var reg 8 R% \registers[4] [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mycpu $end
+$scope module Reg_File $end
+$var reg 8 S% \registers[5] [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mycpu $end
+$scope module Reg_File $end
+$var reg 8 T% \registers[6] [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module mycpu $end
+$scope module Reg_File $end
+$var reg 8 U% \registers[7] [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+1D%
+0C%
+b10 2%
+b1 1%
+b0 0%
+$end
+#0
+$dumpvars
+bx U%
+bx T%
+bx S%
+bx R%
+bx Q%
+bx P%
+bx O%
+bx N%
+bx M%
+0L%
+bx K%
+b1000 J%
+xI%
+0H%
+bx G%
+bx F%
+0E%
+bx B%
+bx A%
+bx @%
+bx ?%
+b0xxxxxxxxxx >%
+x=%
+x<%
+bx ;%
+bx :%
+b1000 9%
+x8%
+b0 7%
+bx 6%
+b0 5%
+b0xxxxxxxx 4%
+bx 3%
+bx /%
+bx .%
+bx -%
+bx ,%
+x+%
+bx *%
+x)%
+x(%
+bx '%
+bx &%
+bx %%
+b100000000 $%
+b100000000 #%
+0"%
+bx !%
+0~$
+bx }$
+b0xxxxxxxx |$
+bx {$
+bx z$
+bx y$
+bx x$
+bx w$
+bx v$
+bx u$
+bx t$
+bx s$
+bx r$
+bx q$
+bx p$
+bx o$
+bx n$
+bx m$
+bx l$
+bx k$
+bx j$
+bx i$
+bx h$
+bx g$
+bx f$
+bx e$
+bx d$
+bx c$
+bx b$
+bx a$
+bx `$
+bx _$
+bx ^$
+bx ]$
+bx \$
+bx [$
+bx Z$
+bx Y$
+bx X$
+bx W$
+bx V$
+bx U$
+bx T$
+bx S$
+bx R$
+bx Q$
+bx P$
+bx O$
+bx N$
+bx M$
+bx L$
+bx K$
+bx J$
+bx I$
+bx H$
+bx G$
+bx F$
+0E$
+bx D$
+bx C$
+bx B$
+xA$
+bx @$
+bx ?$
+x>$
+x=$
+x<$
+bx ;$
+bx :$
+bx 9$
+bx 8$
+bx 7$
+bx 6$
+bx 5$
+bx 4$
+x3$
+x2$
+x1$
+x0$
+bx /$
+x.$
+bx -$
+1,$
+0+$
+bx *$
+0)$
+bx ($
+0'$
+0&$
+0%$
+bx $$
+bx #$
+0"$
+0!$
+bx ~#
+0}#
+b0xxxxxxxx |#
+bx {#
+xz#
+bx y#
+bx x#
+xw#
+bx v#
+0u#
+bx t#
+bx s#
+bx r#
+bx q#
+bx p#
+bx o#
+bx n#
+bx m#
+b0 l#
+b0 k#
+b0 j#
+b0 i#
+b0 h#
+b0 g#
+b0 f#
+b0 e#
+b0 d#
+b0 c#
+b0 b#
+b0 a#
+b0 `#
+b0 _#
+b0 ^#
+b0 ]#
+b0 \#
+b0 [#
+b0 Z#
+b0 Y#
+b0 X#
+b0 W#
+b0 V#
+b0 U#
+b0 T#
+b0 S#
+b0 R#
+b0 Q#
+b0 P#
+b0 O#
+b0 N#
+b0 M#
+b0 L#
+b0 K#
+b0 J#
+b0 I#
+b0 H#
+b0 G#
+b0 F#
+b0 E#
+b0 D#
+b0 C#
+b0 B#
+b0 A#
+b0 @#
+b0 ?#
+b0 >#
+b0 =#
+b0 <#
+b0 ;#
+b0 :#
+b0 9#
+b0 8#
+b0 7#
+b0 6#
+b0 5#
+b0 4#
+b0 3#
+b0 2#
+b0 1#
+b0 0#
+b0 /#
+b0 .#
+b0 -#
+b0 ,#
+b0 +#
+b0 *#
+b0 )#
+b0 (#
+b0 '#
+b0 &#
+b0 %#
+b0 $#
+b0 ##
+b0 "#
+b0 !#
+b0 ~"
+b0 }"
+b0 |"
+b0 {"
+b0 z"
+b0 y"
+b0 x"
+b0 w"
+b0 v"
+b0 u"
+b0 t"
+b0 s"
+b0 r"
+b0 q"
+b0 p"
+b0 o"
+b0 n"
+b0 m"
+b0 l"
+b0 k"
+b0 j"
+b0 i"
+b0 h"
+b0 g"
+b0 f"
+b0 e"
+b0 d"
+b0 c"
+b0 b"
+b0 a"
+b0 `"
+b0 _"
+b0 ^"
+b0 ]"
+b0 \"
+b0 ["
+b0 Z"
+b0 Y"
+b0 X"
+b0 W"
+b0 V"
+b0 U"
+b0 T"
+b0 S"
+b0 R"
+b0 Q"
+b0 P"
+b0 O"
+b0 N"
+b0 M"
+b0 L"
+b0 K"
+b0 J"
+b0 I"
+b0 H"
+b0 G"
+b0 F"
+b0 E"
+b0 D"
+b0 C"
+b0 B"
+b0 A"
+b0 @"
+b0 ?"
+b0 >"
+b0 ="
+b0 <"
+b0 ;"
+b0 :"
+b0 9"
+b0 8"
+b0 7"
+b0 6"
+b0 5"
+b0 4"
+b0 3"
+b0 2"
+b0 1"
+b0 0"
+b0 /"
+b0 ."
+b0 -"
+b0 ,"
+b0 +"
+b0 *"
+b0 )"
+b0 ("
+b0 '"
+b0 &"
+b0 %"
+b0 $"
+b0 #"
+b0 ""
+b0 !"
+b0 ~
+b0 }
+b0 |
+b0 {
+b0 z
+b0 y
+b0 x
+b0 w
+b0 v
+b0 u
+b0 t
+b0 s
+b0 r
+b0 q
+b0 p
+b0 o
+b0 n
+b0 m
+b0 l
+b0 k
+b0 j
+b0 i
+b0 h
+b0 g
+b0 f
+b0 e
+b0 d
+b0 c
+b0 b
+b0 a
+b0 `
+b0 _
+b0 ^
+b0 ]
+b0 \
+b0 [
+b0 Z
+b0 Y
+b0 X
+b0 W
+b0 V
+b0 U
+b0 T
+b0 S
+b0 R
+b0 Q
+b0 P
+b0 O
+b0 N
+b0 M
+b0 L
+b0 K
+b0 J
+b0 I
+b0 H
+b0 G
+b0 F
+b0 E
+b0 D
+b0 C
+b0 B
+b0 A
+b0 @
+b0 ?
+b0 >
+b0 =
+b0 <
+b0 ;
+b0 :
+b0 9
+b0 8
+b0 7
+b0 6
+b0 5
+b0 4
+b0 3
+b0 2
+b0 1
+b0 0
+b0 /
+b0 .
+b0 -
+b0 ,
+b0 +
+b0 *
+b0 )
+bx (
+bx '
+bx &
+bx %
+bx $
+bx #
+bx "
+bx !
+$end
+#40
+b1000 9%
+b1000 J%
+1+$
+#50
+0I%
+b0 B%
+b0 ?%
+b0 @%
+b0 >%
+b0 {#
+b0 :$
+b0 j$
+b0 U%
+b0 T%
+b0 S%
+b0 R%
+b0 Q%
+b0 P%
+b0 O%
+b0 N%
+0,$
+#59
+b0 l$
+1E$
+1u#
+1H%
+1%$
+0<%
+#60
+b100 k$
+b100 8$
+b100 f$
+b100 h$
+0=%
+b100 9$
+b100 e$
+b100 i$
+b100 m$
+#80
+0+$
+#120
+1L%
+1'$
+b0 ($
+b0 G%
+b0 K%
+1&$
+1H%
+1E%
+1+$
+#160
+0+$
+#200
+1+$
+#240
+0+$
+#280
+1+$
+#320
+0+$
+#360
+1+$
+#400
+0+$
+#440
+1+$
+#480
+0+$
+#520
+1+$
+#560
+0+$
+#600
+1+$
+bx00001001 x#
+bx00001001 A%
+bx00001001 M%
+#640
+0+$
+#680
+1+$
+#720
+0+$
+#760
+1+$
+#800
+0+$
+#840
+1+$
+#880
+0+$
+#920
+1+$
+#960
+0+$
+#1000
+1+$
+bx0000000000001001 x#
+bx0000000000001001 A%
+bx0000000000001001 M%
+#1040
+0+$
+#1080
+1+$
+#1120
+0+$
+#1160
+1+$
+#1200
+0+$
+#1240
+1+$
+#1280
+0+$
+#1320
+1+$
+#1360
+0+$
+#1400
+1+$
+bx000000000000000000001001 x#
+bx000000000000000000001001 A%
+bx000000000000000000001001 M%
+#1440
+0+$
+#1480
+1+$
+#1520
+0+$
+#1560
+1+$
+#1600
+0+$
+#1640
+1+$
+#1680
+0+$
+#1720
+1+$
+#1760
+0+$
+#1800
+1+$
+bx00000000000000000000000000001001 x#
+bx00000000000000000000000000001001 A%
+bx00000000000000000000000000001001 M%
+#1840
+0+$
+#1880
+1+$
+#1920
+0+$
+#1960
+1+$
+#2000
+0+$
+#2040
+1+$
+#2080
+0+$
+#2120
+1+$
+#2160
+0+$
+#2200
+1+$
+bx0000000100000000000000000000000000001001 x#
+bx0000000100000000000000000000000000001001 A%
+bx0000000100000000000000000000000000001001 M%
+#2240
+0+$
+#2280
+1+$
+#2320
+0+$
+#2360
+1+$
+#2400
+0+$
+#2440
+1+$
+#2480
+0+$
+#2520
+1+$
+#2560
+0+$
+#2600
+1+$
+bx000000000000000100000000000000000000000000001001 x#
+bx000000000000000100000000000000000000000000001001 A%
+bx000000000000000100000000000000000000000000001001 M%
+#2640
+0+$
+#2680
+1+$
+#2720
+0+$
+#2760
+1+$
+#2800
+0+$
+#2840
+1+$
+#2880
+0+$
+#2920
+1+$
+#2960
+0+$
+#3000
+1+$
+bx00000001000000000000000100000000000000000000000000001001 x#
+bx00000001000000000000000100000000000000000000000000001001 A%
+bx00000001000000000000000100000000000000000000000000001001 M%
+#3040
+0+$
+#3080
+1+$
+#3120
+0+$
+#3160
+1+$
+#3200
+0+$
+#3240
+1+$
+#3280
+0+$
+#3320
+1+$
+#3360
+0+$
+#3400
+1+$
+bx0000000000000001000000000000000100000000000000000000000000001001 x#
+bx0000000000000001000000000000000100000000000000000000000000001001 A%
+bx0000000000000001000000000000000100000000000000000000000000001001 M%
+#3440
+0+$
+#3480
+1+$
+#3520
+0+$
+#3560
+1+$
+#3600
+0+$
+#3640
+1+$
+#3680
+0+$
+#3720
+1+$
+#3760
+0+$
+#3800
+1+$
+bx000000010000000000000001000000000000000100000000000000000000000000001001 x#
+bx000000010000000000000001000000000000000100000000000000000000000000001001 A%
+bx000000010000000000000001000000000000000100000000000000000000000000001001 M%
+#3840
+0+$
+#3880
+1+$
+#3920
+0+$
+#3960
+1+$
+#4000
+0+$
+#4040
+1+$
+#4080
+0+$
+#4120
+1+$
+#4160
+0+$
+#4200
+1+$
+bx00000000000000010000000000000001000000000000000100000000000000000000000000001001 x#
+bx00000000000000010000000000000001000000000000000100000000000000000000000000001001 A%
+bx00000000000000010000000000000001000000000000000100000000000000000000000000001001 M%
+#4240
+0+$
+#4280
+1+$
+#4320
+0+$
+#4360
+1+$
+#4400
+0+$
+#4440
+1+$
+#4480
+0+$
+#4520
+1+$
+#4560
+0+$
+#4600
+1+$
+bx0000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 x#
+bx0000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 A%
+bx0000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 M%
+#4640
+0+$
+#4680
+1+$
+#4720
+0+$
+#4760
+1+$
+#4800
+0+$
+#4840
+1+$
+#4880
+0+$
+#4920
+1+$
+#4960
+0+$
+#5000
+1+$
+bx000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 x#
+bx000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 A%
+bx000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 M%
+#5040
+0+$
+#5080
+1+$
+#5120
+0+$
+#5160
+1+$
+#5200
+0+$
+#5240
+1+$
+#5280
+0+$
+#5320
+1+$
+#5360
+0+$
+#5400
+1+$
+bx00000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 x#
+bx00000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 A%
+bx00000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 M%
+#5440
+0+$
+#5480
+1+$
+#5520
+0+$
+#5560
+1+$
+#5600
+0+$
+#5640
+1+$
+#5680
+0+$
+#5720
+1+$
+#5760
+0+$
+#5800
+1+$
+bx0000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 x#
+bx0000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 A%
+bx0000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 M%
+#5840
+0+$
+#5880
+1+$
+#5920
+0+$
+#5960
+1+$
+#6000
+0+$
+#6040
+1+$
+#6080
+0+$
+#6120
+1+$
+#6160
+0+$
+#6200
+1+$
+bx000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 x#
+bx000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 A%
+bx000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 M%
+#6240
+0+$
+#6280
+1+$
+#6320
+0+$
+#6360
+1+$
+#6400
+0+$
+#6440
+1+$
+#6480
+0+$
+#6520
+1+$
+#6560
+0+$
+#6600
+0E%
+1H%
+1+$
+0L%
+0'$
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 x#
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 A%
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 M%
+#6610
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 !
+#6620
+1I%
+b0 n$
+b1 u$
+b0 s$
+b0 q$
+b0 ;$
+b0 X$
+b1001 D$
+b1001 b$
+b1001 $$
+b1001 B$
+b1001 F%
+1=%
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000001001 :%
+b0 ;%
+#6629
+b0 k$
+0E$
+0u#
+0H%
+0%$
+1<%
+#6630
+0.$
+02$
+b1001 ?$
+b1001 V$
+b1001 c$
+0<$
+0w#
+0z#
+03$
+b0 G$
+b0 Z$
+b0 g$
+0A$
+b0 J$
+b0 T$
+b0 Y$
+1=$
+0>$
+11$
+#6640
+08%
+b10 /%
+b0 -%
+b1 .%
+b1001 C$
+b1001 ]$
+b1001 p$
+b1001 *$
+b1001 -$
+b1001 %%
+b1001 H$
+b1001 \$
+b1001 y$
+b1001 I$
+b1001 U$
+b1001 x$
+b0 @$
+b0 `$
+b0 a$
+b0 K$
+b0 W$
+b0 w$
+bx1xx1 O$
+b0x00x R$
+b0 M$
+b1001 Q$
+b100 7$
+b100 d$
+b100 o$
+b0 4$
+b0 _$
+b0 t$
+b0 z$
+b0 v#
+b0 /$
+b0 ,%
+b0 5$
+b0 r$
+b0 v$
+0+$
+#6649
+0)%
+#6650
+0+%
+0(%
+b1001 O$
+b0 R$
+b0 L$
+b0 N$
+b0 F$
+b0 ^$
+b0 {$
+b0 P$
+#6660
+00$
+b1001 S$
+#6680
+b100 k$
+1+$
+#6690
+b1 @%
+b100 >%
+b100 {#
+b100 :$
+b100 j$
+b1001 N%
+#6700
+b1 ?$
+b1 V$
+b1 c$
+b1000 k$
+b1 n$
+b1 q$
+b1 D$
+b1 b$
+b1000 8$
+b1000 f$
+b1000 h$
+b10000000000000001 $$
+b10000000000000001 B$
+b10000000000000001 F%
+b1000 9$
+b1000 e$
+b1000 i$
+b1000 m$
+#6710
+b0 /%
+b1 C$
+b1 ]$
+b1 p$
+b1 *$
+b1 -$
+b1 %%
+b1 H$
+b1 \$
+b1 y$
+b1 I$
+b1 U$
+b1 x$
+b1001 K$
+b1001 W$
+b1001 w$
+b1 O$
+b1 Q$
+b1001 v#
+b1001 /$
+b1001 ,%
+b1001 5$
+b1001 r$
+b1001 v$
+#6720
+b1001 O$
+b1 R$
+b100 L$
+b10010 M$
+b10000100 N$
+b1001 P$
+b1100 7$
+b1100 d$
+b1100 o$
+0+$
+#6730
+b1010 S$
+#6760
+1+$
+#6770
+b10 @%
+b1000 >%
+b1000 {#
+b1000 :$
+b1000 j$
+b1 O%
+#6780
+b1100 k$
+b0 n$
+b0 q$
+b10000 ;$
+b10000 X$
+b1100 8$
+b1100 f$
+b1100 h$
+b10000000000000000000000000001 $$
+b10000000000000000000000000001 B$
+b10000000000000000000000000001 F%
+b1100 9$
+b1100 e$
+b1100 i$
+b1100 m$
+#6790
+b1000 l$
+1E$
+1u#
+b1 5%
+1)$
+b1 @$
+b1 `$
+b1 a$
+1w#
+0=$
+01$
+b1 4$
+b1 _$
+b1 t$
+b1 z$
+#6800
+b11111111 F$
+b11111111 ^$
+b11111111 {$
+0+$
+#6840
+1~$
+1"$
+bx |#
+bx |$
+bx 4%
+b0 #$
+b0 }$
+b0 3%
+1!$
+b1 5%
+b1 7%
+1+$
+#6880
+0+$
+#6920
+1+$
+#6960
+0+$
+#7000
+1+$
+#7040
+0+$
+#7080
+1+$
+#7120
+0+$
+#7160
+1+$
+#7200
+0+$
+#7240
+1+$
+#7280
+0+$
+#7320
+1+$
+bx00000000 ~#
+bx00000000 !%
+bx00000000 *%
+#7360
+0+$
+#7400
+1+$
+#7440
+0+$
+#7480
+1+$
+#7520
+0+$
+#7560
+1+$
+#7600
+0+$
+#7640
+1+$
+#7680
+0+$
+#7720
+1+$
+bx0000000000000000 ~#
+bx0000000000000000 !%
+bx0000000000000000 *%
+#7760
+0+$
+#7800
+1+$
+#7840
+0+$
+#7880
+1+$
+#7920
+0+$
+#7960
+1+$
+#8000
+0+$
+#8040
+1+$
+#8080
+0+$
+#8120
+1+$
+bx000000000000000000000000 ~#
+bx000000000000000000000000 !%
+bx000000000000000000000000 *%
+#8160
+0+$
+#8200
+1+$
+#8240
+0+$
+#8280
+1+$
+#8320
+0+$
+#8360
+1+$
+#8400
+0+$
+#8440
+1+$
+#8480
+0+$
+#8520
+b0 7%
+b1 5%
+1+$
+0~$
+0"$
+b0 ~#
+b0 !%
+b0 *%
+#8530
+b0 m#
+#8540
+b1000 k$
+0E$
+0u#
+0)$
+b0xxxxxxxx |#
+b0xxxxxxxx |$
+b0xxxxxxxx 4%
+bx #$
+bx }$
+bx 3%
+0!$
+18%
+b0 y#
+b0 6$
+b0 [$
+b0 6%
+b0 '%
+1+%
+b0 &%
+#8549
+b0 5%
+1)%
+#8560
+0+$
+#8600
+b1100 k$
+1+$
+#8610
+b11 @%
+b1100 >%
+b1100 {#
+b1100 :$
+b1100 j$
+b100100000000 m#
+#8620
+b10000 k$
+b0 u$
+b1 s$
+b10001 ;$
+b10001 X$
+b0 D$
+b0 b$
+b10000 8$
+b10000 f$
+b10000 h$
+b10001000000000000000100000000 $$
+b10001000000000000000100000000 B$
+b10001000000000000000100000000 F%
+b1001 y#
+b1001 6$
+b1001 [$
+b1001 6%
+b10000 9$
+b10000 e$
+b10000 i$
+b10000 m$
+1(%
+b100100000000 &%
+#8630
+b0 ?$
+b0 V$
+b0 c$
+1=$
+#8640
+b0 .%
+b0 C$
+b0 ]$
+b0 p$
+b0 *$
+b0 -$
+b0 %%
+b0 H$
+b0 \$
+b0 y$
+b0 I$
+b0 U$
+b0 x$
+b1001 @$
+b1001 `$
+b1001 a$
+b1 K$
+b1 W$
+b1 w$
+b0 R$
+b1001 N$
+b1001 M$
+b1001 L$
+b0 Q$
+b1001 4$
+b1001 _$
+b1001 t$
+b1001 z$
+b1 v#
+b1 /$
+b1 ,%
+b1 5$
+b1 r$
+b1 v$
+b10000 7$
+b10000 d$
+b10000 o$
+0+$
+#8650
+b0 y#
+b0 6$
+b0 [$
+b0 6%
+b1 O$
+b1 L$
+b1 M$
+b1 N$
+b11110111 F$
+b11110111 ^$
+b11110111 {$
+b0 P$
+#8660
+b1 S$
+#8680
+1+$
+#8690
+bx ($
+bx G%
+bx K%
+0&$
+b1 B%
+b0 @%
+b10000 >%
+b10000 {#
+b10000 :$
+b10000 j$
+b100100000001 m#
+#8700
+0I%
+bx ?$
+bx V$
+bx c$
+b10100 k$
+bx n$
+bx u$
+bx s$
+bx q$
+bx ;$
+bx X$
+bx D$
+bx b$
+b10100 8$
+b10100 f$
+b10100 h$
+bx $$
+bx B$
+bx F%
+bx ;%
+bx :%
+0=%
+b1 y#
+b1 6$
+b1 [$
+b1 6%
+b10100 9$
+b10100 e$
+b10100 i$
+b10100 m$
+b100100000001 &%
+#8709
+b10000 l$
+1E$
+1u#
+1H%
+1%$
+0<%
+#8710
+08%
+bx /%
+bx -%
+bx .%
+bx C$
+bx ]$
+bx p$
+bx *$
+bx -$
+bx %%
+bx H$
+bx \$
+bx y$
+bx I$
+bx U$
+bx x$
+bx1 O$
+b0x R$
+bx Q$
+#8719
+b10 5%
+1)$
+0)%
+#8720
+0)$
+b0 5%
+x0$
+bx @$
+bx `$
+bx a$
+bx K$
+bx W$
+bx w$
+bx '%
+bx &%
+x+%
+x(%
+b0xxxxxxx P$
+bx S$
+bx 4$
+bx _$
+bx t$
+bx z$
+bx v#
+bx /$
+bx ,%
+bx 5$
+bx r$
+bx v$
+bx 7$
+bx d$
+bx o$
+0+$
+#8730
+bx O$
+bx R$
+bx L$
+bx M$
+bx N$
+bx F$
+bx ^$
+bx {$
+#8760
+1L%
+1'$
+b1 ($
+b1 G%
+b1 K%
+1&$
+1H%
+1E%
+1+$
+#8800
+0+$
+#8840
+1+$
+#8880
+0+$
+#8920
+1+$
+#8960
+0+$
+#9000
+1+$
+#9040
+0+$
+#9080
+1+$
+#9120
+0+$
+#9160
+1+$
+#9200
+0+$
+#9240
+1+$
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000000001 x#
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000000001 A%
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000000000000000000001 M%
+#9280
+0+$
+#9320
+1+$
+#9360
+0+$
+#9400
+1+$
+#9440
+0+$
+#9480
+1+$
+#9520
+0+$
+#9560
+1+$
+#9600
+0+$
+#9640
+1+$
+#9680
+0+$
+#9720
+1+$
+#9760
+0+$
+#9800
+1+$
+#9840
+0+$
+#9880
+1+$
+#9920
+0+$
+#9960
+1+$
+#10000
+0+$
+#10040
+1+$
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000100000000000000001 x#
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000100000000000000001 A%
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100000000000000100000000000000001 M%
+#10080
+0+$
+#10120
+1+$
+#10160
+0+$
+#10200
+1+$
+#10240
+0+$
+#10280
+1+$
+#10320
+0+$
+#10360
+1+$
+#10400
+0+$
+#10440
+1+$
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100001110000000100000000000000001 x#
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100001110000000100000000000000001 A%
+b10001000000000000000100000000000100000000000000000000000000010000000000000001000000000000000100001110000000100000000000000001 M%
+#10480
+0+$
+#10520
+1+$
+#10560
+0+$
+#10600
+1+$
+#10640
+0+$
+#10680
+1+$
+#10720
+0+$
+#10760
+1+$
+#10800
+0+$
+#10840
+1+$
+#10880
+0+$
+#10920
+1+$
+#10960
+0+$
+#11000
+1+$
+#11040
+0+$
+#11080
+1+$
+#11120
+0+$
+#11160
+1+$
+#11200
+0+$
+#11240
+1+$
+#11280
+0+$
+#11320
+1+$
+#11360
+0+$
+#11400
+1+$
+#11440
+0+$
+#11480
+1+$
+#11520
+0+$
+#11560
+1+$
+#11600
+0+$
+#11640
+1+$
+b10001000000000000000100000000000100000000000000000000000000010000000000000011000000000000000100001110000000100000000000000001 x#
+b10001000000000000000100000000000100000000000000000000000000010000000000000011000000000000000100001110000000100000000000000001 A%
+b10001000000000000000100000000000100000000000000000000000000010000000000000011000000000000000100001110000000100000000000000001 M%
+#11680
+0+$
+#11720
+1+$
+#11760
+0+$
+#11800
+1+$
+#11840
+0+$
+#11880
+1+$
+#11920
+0+$
+#11960
+1+$
+#12000
+0+$
+#12040
+1+$
+b10001000000000000000100000000000100000000000000000000000000010000111000000011000000000000000100001110000000100000000000000001 x#
+b10001000000000000000100000000000100000000000000000000000000010000111000000011000000000000000100001110000000100000000000000001 A%
+b10001000000000000000100000000000100000000000000000000000000010000111000000011000000000000000100001110000000100000000000000001 M%
+#12080
+0+$
+#12120
+1+$
+#12160
+0+$
+#12200
+1+$
+#12240
+0+$
+#12280
+1+$
+#12320
+0+$
+#12360
+1+$
+#12400
+0+$
+#12440
+1+$
+#12480
+0+$
+#12520
+1+$
+#12560
+0+$
+#12600
+1+$
+#12640
+0+$
+#12680
+1+$
+#12720
+0+$
+#12760
+1+$
+#12800
+0+$
+#12840
+1+$
+#12880
+0+$
+#12920
+1+$
+#12960
+0+$
+#13000
+1+$
+#13040
+0+$
+#13080
+1+$
+#13120
+0+$
+#13160
+1+$
+#13200
+0+$
+#13240
+1+$
+b10001000000000000000100000000000100000000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 x#
+b10001000000000000000100000000000100000000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 A%
+b10001000000000000000100000000000100000000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 M%
+#13280
+0+$
+#13320
+1+$
+#13360
+0+$
+#13400
+1+$
+#13440
+0+$
+#13480
+1+$
+#13520
+0+$
+#13560
+1+$
+#13600
+0+$
+#13640
+1+$
+b10001000000000000000100000000000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 x#
+b10001000000000000000100000000000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 A%
+b10001000000000000000100000000000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 M%
+#13680
+0+$
+#13720
+1+$
+#13760
+0+$
+#13800
+1+$
+#13840
+0+$
+#13880
+1+$
+#13920
+0+$
+#13960
+1+$
+#14000
+0+$
+#14040
+1+$
+b10001000000000000000100000010000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 x#
+b10001000000000000000100000010000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 A%
+b10001000000000000000100000010000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 M%
+#14080
+0+$
+#14120
+1+$
+#14160
+0+$
+#14200
+1+$
+#14240
+0+$
+#14280
+1+$
+#14320
+0+$
+#14360
+1+$
+#14400
+0+$
+#14440
+1+$
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 x#
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 A%
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 M%
+#14480
+0+$
+#14520
+1+$
+#14560
+0+$
+#14600
+1+$
+#14640
+0+$
+#14680
+1+$
+#14720
+0+$
+#14760
+1+$
+#14800
+0+$
+#14840
+1+$
+#14880
+0+$
+#14920
+1+$
+#14960
+0+$
+#15000
+1+$
+#15040
+0+$
+#15080
+1+$
+#15120
+0+$
+#15160
+1+$
+#15200
+0+$
+#15240
+0E%
+1H%
+1+$
+0L%
+0'$
+#15250
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 "
+#15260
+1I%
+b1 ?$
+b1 V$
+b1 c$
+b10 n$
+b1 u$
+b0 s$
+b10 q$
+b1110 ;$
+b1110 X$
+b1 D$
+b1 b$
+b1110000000100000000000000001 $$
+b1110000000100000000000000001 B$
+b1110000000100000000000000001 F%
+1=%
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000001 :%
+b0 ;%
+#15269
+b10000 k$
+0E$
+0u#
+0H%
+0%$
+1<%
+#15270
+b0 /%
+b0 -%
+b1 .%
+0E$
+0u#
+b1 *$
+b1 -$
+b1 %%
+b1 H$
+b1 \$
+b1 y$
+b1 C$
+b1 ]$
+b1 p$
+0)$
+bx ?$
+bx V$
+bx c$
+b1 I$
+b1 U$
+b1 x$
+bx1 O$
+b0x R$
+bx0 M$
+1<$
+0w#
+1z#
+0=$
+11$
+b1 Q$
+#15280
+bx /%
+bx -%
+bx .%
+bx *$
+bx -$
+bx %%
+bx H$
+bx \$
+bx y$
+b1 ?$
+b1 V$
+b1 c$
+b1001 C$
+b1001 ]$
+b1001 p$
+08%
+b10 5%
+bx I$
+bx U$
+bx x$
+b1 @$
+b1 `$
+b1 a$
+b1001 K$
+b1001 W$
+b1001 w$
+b1001 y#
+b1001 6$
+b1001 [$
+b1001 6%
+b0 '%
+b100100000001 &%
+1+%
+1(%
+bx O$
+bx R$
+bx M$
+bx Q$
+b11100 7$
+b11100 d$
+b11100 o$
+b1 4$
+b1 _$
+b1 t$
+b1 z$
+b1001 v#
+b1001 /$
+b1001 ,%
+b1001 5$
+b1001 r$
+b1001 v$
+0+$
+#15290
+b0 /%
+b0 -%
+b1 .%
+b1 *$
+b1 -$
+b1 %%
+b1 H$
+b1 \$
+b1 y$
+b0 5%
+b1 I$
+b1 U$
+b1 x$
+bx '%
+bx &%
+x+%
+x(%
+b1 Q$
+b1001 O$
+b1 R$
+b10000100 N$
+b10010 M$
+b100 L$
+b11111111 F$
+b11111111 ^$
+b11111111 {$
+#15300
+18%
+b10 5%
+00$
+b0 '%
+b100100000001 &%
+1+%
+1(%
+b1010 S$
+b1001 P$
+#15309
+b0 5%
+1)%
+#15320
+b10100 k$
+1+$
+#15330
+b1 @%
+b10100 >%
+b10100 {#
+b10100 :$
+b10100 j$
+b1001 P%
+#15340
+b11000 k$
+b11 n$
+b11 q$
+b11000 8$
+b11000 f$
+b11000 h$
+b1110000000110000000000000001 $$
+b1110000000110000000000000001 B$
+b1110000000110000000000000001 F%
+b11000 9$
+b11000 e$
+b11000 i$
+b11000 m$
+#15360
+b100100 7$
+b100100 d$
+b100100 o$
+0+$
+#15400
+1+$
+#15410
+b10 @%
+b11000 >%
+b11000 {#
+b11000 :$
+b11000 j$
+b1001 Q%
+#15420
+b11100 k$
+b100 n$
+b100 q$
+b11 ;$
+b11 X$
+b11100 8$
+b11100 f$
+b11100 h$
+b11000001000000000000000001 $$
+b11000001000000000000000001 B$
+b11000001000000000000000001 F%
+b11100 9$
+b11100 e$
+b11100 i$
+b11100 m$
+#15430
+b10 /%
+b10 .%
+b1010 *$
+b1010 -$
+b1010 %%
+b1010 H$
+b1010 \$
+b1010 y$
+b11111111 ?$
+b11111111 V$
+b11111111 c$
+b1010 C$
+b1010 ]$
+b1010 p$
+b1010 I$
+b1010 U$
+b1010 x$
+b11111111 @$
+b11111111 `$
+b11111111 a$
+0<$
+0z#
+b1 J$
+b1 T$
+b1 Y$
+1>$
+#15440
+08%
+bx y#
+bx 6$
+bx [$
+bx 6%
+bx '%
+bx &%
+0+%
+0(%
+b11111111 O$
+b1001 R$
+b0 L$
+b0 M$
+b10010 N$
+b11111111 Q$
+b101100 7$
+b101100 d$
+b101100 o$
+0+$
+#15449
+0)%
+#15450
+b0 .%
+b1000 C$
+b1000 ]$
+b1000 p$
+b1000 *$
+b1000 -$
+b1000 %%
+b1000 H$
+b1000 \$
+b1000 y$
+b1000 I$
+b1000 U$
+b1000 x$
+b11110111 P$
+b1000 S$
+#15480
+1+$
+#15490
+b11 @%
+b11100 >%
+b11100 {#
+b11100 :$
+b11100 j$
+b1000 R%
+#15500
+b100000 k$
+b0 n$
+b10 u$
+b100 s$
+b0 q$
+b10001 ;$
+b10001 X$
+b10 D$
+b10 b$
+b100000 8$
+b100000 f$
+b100000 h$
+b10001000000000000010000000010 $$
+b10001000000000000010000000010 B$
+b10001000000000000010000000010 F%
+b100000 9$
+b100000 e$
+b100000 i$
+b100000 m$
+#15510
+b11100 k$
+b11100 l$
+b111 /%
+b111 -%
+b11 .%
+b11111111 C$
+b11111111 ]$
+b11111111 p$
+0E$
+0u#
+b11111111 *$
+b11111111 -$
+b11111111 %%
+b11111111 H$
+b11111111 \$
+b11111111 y$
+b1 5%
+0)$
+b11111111 I$
+b11111111 U$
+b11111111 x$
+b10 ?$
+b10 V$
+b10 c$
+b1 @$
+b1 `$
+b1 a$
+1w#
+b0 J$
+b0 T$
+b0 Y$
+1=$
+0>$
+01$
+#15520
+b0 /%
+b0 -%
+b10 .%
+b10 C$
+b10 ]$
+b10 p$
+b10 *$
+b10 -$
+b10 %%
+b10 H$
+b10 \$
+b10 y$
+b10 I$
+b10 U$
+b10 x$
+b1001 @$
+b1001 `$
+b1001 a$
+b1000 K$
+b1000 W$
+b1000 w$
+b1011 O$
+b0 R$
+b1000010 N$
+b100100 M$
+b10 L$
+b10 Q$
+b1001 4$
+b1001 _$
+b1001 t$
+b1001 z$
+b1000 v#
+b1000 /$
+b1000 ,%
+b1000 5$
+b1000 r$
+b1000 v$
+b100000 7$
+b100000 d$
+b100000 o$
+0+$
+#15530
+18%
+b10 5%
+b0 y#
+b0 6$
+b0 [$
+b0 6%
+b0 '%
+b100100000001 &%
+1+%
+1(%
+b1010 O$
+b10 L$
+b100000 M$
+b10 N$
+b11110111 F$
+b11110111 ^$
+b11110111 {$
+b10000 P$
+#15539
+b0 5%
+1)%
+#15540
+b1010 S$
+#15560
+b100000 k$
+1+$
+#15570
+bx ($
+bx G%
+bx K%
+0&$
+b10 B%
+b0 @%
+b100000 >%
+b100000 {#
+b100000 :$
+b100000 j$
+b10000000100100000001 m#
+#15580
+0I%
+bx ?$
+bx V$
+bx c$
+b100100 k$
+bx n$
+bx u$
+bx s$
+bx q$
+bx ;$
+bx X$
+bx D$
+bx b$
+b100100 8$
+b100100 f$
+b100100 h$
+bx $$
+bx B$
+bx F%
+bx ;%
+bx :%
+0=%
+b1000 y#
+b1000 6$
+b1000 [$
+b1000 6%
+b100100 9$
+b100100 e$
+b100100 i$
+b100100 m$
+b10000000100100000001 &%
+#15589
+b100000 l$
+1E$
+1u#
+1H%
+1%$
+0<%
+#15590
+08%
+bx /%
+bx -%
+bx .%
+bx C$
+bx ]$
+bx p$
+bx *$
+bx -$
+bx %%
+bx H$
+bx \$
+bx y$
+bx I$
+bx U$
+bx x$
+bx1xxx O$
+b0x000 R$
+b1000 N$
+b1000 M$
+b1000 L$
+bx Q$
+#15599
+b10 5%
+1)$
+0)%
+#15600
+0)$
+b0 5%
+x0$
+bx @$
+bx `$
+bx a$
+bx K$
+bx W$
+bx w$
+bx '%
+bx &%
+x+%
+x(%
+b0xxxx000 P$
+bx S$
+bx 4$
+bx _$
+bx t$
+bx z$
+bx v#
+bx /$
+bx ,%
+bx 5$
+bx r$
+bx v$
+bx 7$
+bx d$
+bx o$
+0+$
+#15610
+bx O$
+bx R$
+bx L$
+bx M$
+bx N$
+bx F$
+bx ^$
+bx {$
+#15620
+b0xxxxxxx P$
+#15640
+1L%
+1'$
+b10 ($
+b10 G%
+b10 K%
+1&$
+1H%
+1E%
+1+$
+#15680
+0+$
+#15720
+1+$
+#15760
+0+$
+#15800
+1+$
+#15840
+0+$
+#15880
+1+$
+#15920
+0+$
+#15960
+1+$
+#16000
+0+$
+#16040
+1+$
+#16080
+0+$
+#16120
+1+$
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000010 x#
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000010 A%
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001110000000100000000000000010 M%
+#16160
+0+$
+#16200
+1+$
+#16240
+0+$
+#16280
+1+$
+#16320
+0+$
+#16360
+1+$
+#16400
+0+$
+#16440
+1+$
+#16480
+0+$
+#16520
+1+$
+#16560
+0+$
+#16600
+1+$
+#16640
+0+$
+#16680
+1+$
+#16720
+0+$
+#16760
+1+$
+#16800
+0+$
+#16840
+1+$
+#16880
+0+$
+#16920
+1+$
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001110000001010000000000000010 x#
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001110000001010000000000000010 A%
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001110000001010000000000000010 M%
+#16960
+0+$
+#17000
+1+$
+#17040
+0+$
+#17080
+1+$
+#17120
+0+$
+#17160
+1+$
+#17200
+0+$
+#17240
+1+$
+#17280
+0+$
+#17320
+1+$
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001111000001010000000000000010 x#
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001111000001010000000000000010 A%
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000000000100001111000001010000000000000010 M%
+#17360
+0+$
+#17400
+1+$
+#17440
+0+$
+#17480
+1+$
+#17520
+0+$
+#17560
+1+$
+#17600
+0+$
+#17640
+1+$
+#17680
+0+$
+#17720
+1+$
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000010000000001111000001010000000000000010 x#
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000010000000001111000001010000000000000010 A%
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000000000010000000001111000001010000000000000010 M%
+#17760
+0+$
+#17800
+1+$
+#17840
+0+$
+#17880
+1+$
+#17920
+0+$
+#17960
+1+$
+#18000
+0+$
+#18040
+1+$
+#18080
+0+$
+#18120
+1+$
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000001000010000000001111000001010000000000000010 x#
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000001000010000000001111000001010000000000000010 A%
+b10001000000000000010000000010000000110000010000000000000000010000111000000011000001000010000000001111000001010000000000000010 M%
+#18160
+0+$
+#18200
+1+$
+#18240
+0+$
+#18280
+1+$
+#18320
+0+$
+#18360
+1+$
+#18400
+0+$
+#18440
+1+$
+#18480
+0+$
+#18520
+1+$
+b10001000000000000010000000010000000110000010000000000000000010000111000000000000001000010000000001111000001010000000000000010 x#
+b10001000000000000010000000010000000110000010000000000000000010000111000000000000001000010000000001111000001010000000000000010 A%
+b10001000000000000010000000010000000110000010000000000000000010000111000000000000001000010000000001111000001010000000000000010 M%
+#18560
+0+$
+#18600
+1+$
+#18640
+0+$
+#18680
+1+$
+#18720
+0+$
+#18760
+1+$
+#18800
+0+$
+#18840
+1+$
+#18880
+0+$
+#18920
+1+$
+b10001000000000000010000000010000000110000010000000000000000010001000100000000000001000010000000001111000001010000000000000010 x#
+b10001000000000000010000000010000000110000010000000000000000010001000100000000000001000010000000001111000001010000000000000010 A%
+b10001000000000000010000000010000000110000010000000000000000010001000100000000000001000010000000001111000001010000000000000010 M%
+#18960
+0+$
+#19000
+1+$
+#19040
+0+$
+#19080
+1+$
+#19120
+0+$
+#19160
+1+$
+#19200
+0+$
+#19240
+1+$
+#19280
+0+$
+#19320
+1+$
+b10001000000000000010000000010000000110000010000000000000101000001000100000000000001000010000000001111000001010000000000000010 x#
+b10001000000000000010000000010000000110000010000000000000101000001000100000000000001000010000000001111000001010000000000000010 A%
+b10001000000000000010000000010000000110000010000000000000101000001000100000000000001000010000000001111000001010000000000000010 M%
+#19360
+0+$
+#19400
+1+$
+#19440
+0+$
+#19480
+1+$
+#19520
+0+$
+#19560
+1+$
+#19600
+0+$
+#19640
+1+$
+#19680
+0+$
+#19720
+1+$
+#19760
+0+$
+#19800
+1+$
+#19840
+0+$
+#19880
+1+$
+#19920
+0+$
+#19960
+1+$
+#20000
+0+$
+#20040
+1+$
+#20080
+0+$
+#20120
+1+$
+b10001000000000000010000000010000000110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 x#
+b10001000000000000010000000010000000110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 A%
+b10001000000000000010000000010000000110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 M%
+#20160
+0+$
+#20200
+1+$
+#20240
+0+$
+#20280
+1+$
+#20320
+0+$
+#20360
+1+$
+#20400
+0+$
+#20440
+1+$
+#20480
+0+$
+#20520
+1+$
+b10001000000000000010000000010000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 x#
+b10001000000000000010000000010000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 A%
+b10001000000000000010000000010000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 M%
+#20560
+0+$
+#20600
+1+$
+#20640
+0+$
+#20680
+1+$
+#20720
+0+$
+#20760
+1+$
+#20800
+0+$
+#20840
+1+$
+#20880
+0+$
+#20920
+1+$
+b100010000000000000100xxxxxxxx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 x#
+b100010000000000000100xxxxxxxx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 A%
+b100010000000000000100xxxxxxxx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 M%
+#20960
+0+$
+#21000
+1+$
+#21040
+0+$
+#21080
+1+$
+#21120
+0+$
+#21160
+1+$
+#21200
+0+$
+#21240
+1+$
+#21280
+0+$
+#21320
+1+$
+b1000100000000xxxxxxxxxxxxxxxx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 x#
+b1000100000000xxxxxxxxxxxxxxxx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 A%
+b1000100000000xxxxxxxxxxxxxxxx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 M%
+#21360
+0+$
+#21400
+1+$
+#21440
+0+$
+#21480
+1+$
+#21520
+0+$
+#21560
+1+$
+#21600
+0+$
+#21640
+1+$
+#21680
+0+$
+#21720
+1+$
+b10001xxxxxxxxxxxxxxxxxxxxxxxx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 x#
+b10001xxxxxxxxxxxxxxxxxxxxxxxx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 A%
+b10001xxxxxxxxxxxxxxxxxxxxxxxx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 M%
+#21760
+0+$
+#21800
+1+$
+#21840
+0+$
+#21880
+1+$
+#21920
+0+$
+#21960
+1+$
+#22000
+0+$
+#22040
+1+$
+#22080
+0+$
+#22120
+0E%
+1H%
+1+$
+0L%
+0'$
+bx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 x#
+bx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 A%
+bx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 M%
+#22130
+bx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 #
+#22140
+1I%
+b10 ?$
+b10 V$
+b10 c$
+b101 n$
+b10 u$
+b0 s$
+b101 q$
+b1111 ;$
+b1111 X$
+b10 D$
+b10 b$
+b1111000001010000000000000010 $$
+b1111000001010000000000000010 B$
+b1111000001010000000000000010 F%
+1=%
+bx000011110000011000000000000101000001000100000000000001000010000000001111000001010000000000000010 :%
+b0 ;%
+#22149
+b100000 k$
+0E$
+0u#
+0H%
+0%$
+1<%
+#22150
+b0 /%
+b0 -%
+b10 .%
+0E$
+0u#
+b10 *$
+b10 -$
+b10 %%
+b10 H$
+b10 \$
+b10 y$
+b1000 C$
+b1000 ]$
+b1000 p$
+0)$
+b10 I$
+b10 U$
+b10 x$
+bx1x O$
+b0x0 R$
+bx00 M$
+1<$
+0w#
+1z#
+11$
+b10 Q$
+#22160
+18%
+b10 5%
+b1001 @$
+b1001 `$
+b1001 a$
+b1001 K$
+b1001 W$
+b1001 w$
+b0 '%
+b10000000100100000001 &%
+1+%
+1(%
+b0xxxxxx0 P$
+b111000 7$
+b111000 d$
+b111000 o$
+b1001 4$
+b1001 _$
+b1001 t$
+b1001 z$
+b1001 v#
+b1001 /$
+b1001 ,%
+b1001 5$
+b1001 r$
+b1001 v$
+0+$
+#22169
+b0 5%
+1)%
+#22170
+b1011 O$
+b0 R$
+b10 L$
+b100100 M$
+b1000010 N$
+b11110111 F$
+b11110111 ^$
+b11110111 {$
+#22180
+00$
+b10010 P$
+b1011 S$
+#22200
+b100100 k$
+1+$
+#22210
+b1 @%
+b100100 >%
+b100100 {#
+b100100 :$
+b100100 j$
+b1000 S%
+#22220
+b100000 ?$
+b100000 V$
+b100000 c$
+b101000 k$
+b0 n$
+b0 u$
+b100 s$
+b0 q$
+b10001 ;$
+b10001 X$
+b100000 D$
+b100000 b$
+b101000 8$
+b101000 f$
+b101000 h$
+b10001000000000000010000100000 $$
+b10001000000000000010000100000 B$
+b10001000000000000010000100000 F%
+b101000 9$
+b101000 e$
+b101000 i$
+b101000 m$
+#22230
+08%
+b1 -%
+b0 .%
+b100000 *$
+b100000 -$
+b100000 %%
+b100000 H$
+b100000 \$
+b100000 y$
+b100000 C$
+b100000 ]$
+b100000 p$
+b100000 I$
+b100000 U$
+b100000 x$
+b101001 O$
+b1001 N$
+b0 M$
+b0 L$
+0<$
+1w#
+0z#
+01$
+b100000 Q$
+#22239
+b100100 l$
+1E$
+1u#
+b10 5%
+1)$
+0)%
+#22240
+b1000 K$
+b1000 W$
+b1000 w$
+b1 y#
+b1 6$
+b1 [$
+b1 6%
+b100000 P$
+b101001 S$
+b1000 v#
+b1000 /$
+b1000 ,%
+b1000 5$
+b1000 r$
+b1000 v$
+b101000 7$
+b101000 d$
+b101000 o$
+0+$
+#22250
+b101000 O$
+b0 L$
+b0 M$
+b1000 N$
+#22260
+b0 P$
+b101000 S$
+#22280
+1"%
+1"$
+b10000000100100000001 |#
+b10000000100100000001 |$
+b10000000100100000001 4%
+b0 #$
+b0 }$
+b0 3%
+1}#
+b10 5%
+b10 7%
+1+$
+#22290
+0(%
+#22320
+0+$
+#22360
+1+$
+#22400
+0+$
+#22440
+1+$
+#22480
+0+$
+#22520
+1+$
+#22560
+0+$
+#22600
+1+$
+#22640
+0+$
+#22680
+1+$
+#22720
+0+$
+#22760
+1+$
+b1 )
+#22800
+0+$
+#22840
+1+$
+#22880
+0+$
+#22920
+1+$
+#22960
+0+$
+#23000
+1+$
+#23040
+0+$
+#23080
+1+$
+#23120
+0+$
+#23160
+1+$
+b1001 *
+#23200
+0+$
+#23240
+1+$
+#23280
+0+$
+#23320
+1+$
+#23360
+0+$
+#23400
+1+$
+#23440
+0+$
+#23480
+1+$
+#23520
+0+$
+#23560
+1+$
+b1000 +
+#23600
+0+$
+#23640
+1+$
+#23680
+0+$
+#23720
+1+$
+#23760
+0+$
+#23800
+1+$
+#23840
+0+$
+#23880
+1+$
+#23920
+0+$
+#23960
+1~$
+bx |#
+bx |$
+bx 4%
+b1000 #$
+b1000 }$
+b1000 3%
+0}#
+1!$
+b1 7%
+b1 5%
+1+$
+0"%
+1"$
+b0 ,
+#24000
+0+$
+#24040
+1+$
+#24080
+0+$
+#24120
+1+$
+#24160
+0+$
+#24200
+1+$
+#24240
+0+$
+#24280
+1+$
+#24320
+0+$
+#24360
+1+$
+#24400
+0+$
+#24440
+1+$
+#24480
+0+$
+#24520
+1+$
+#24560
+0+$
+#24600
+1+$
+#24640
+0+$
+#24680
+1+$
+#24720
+0+$
+#24760
+1+$
+#24800
+0+$
+#24840
+1+$
+#24880
+0+$
+#24920
+1+$
+#24960
+0+$
+#25000
+1+$
+#25040
+0+$
+#25080
+1+$
+#25120
+0+$
+#25160
+1+$
+#25200
+0+$
+#25240
+1+$
+#25280
+0+$
+#25320
+1+$
+#25360
+0+$
+#25400
+1+$
+#25440
+0+$
+#25480
+1+$
+#25520
+0+$
+#25560
+1+$
+#25600
+0+$
+#25640
+b0 7%
+b1 5%
+1+$
+0~$
+0"$
+#25650
+b0 m#
+#25660
+b100100 k$
+0E$
+0u#
+0)$
+b0xxxxxxxx |#
+b0xxxxxxxx |$
+b0xxxxxxxx 4%
+bx #$
+bx }$
+bx 3%
+0!$
+18%
+b0 y#
+b0 6$
+b0 [$
+b0 6%
+b1 '%
+b0 &%
+#25669
+b0 5%
+1)%
+#25680
+0+$
+#25720
+b101000 k$
+1+$
+#25730
+b10 @%
+b101000 >%
+b101000 {#
+b101000 :$
+b101000 j$
+b1000 m#
+#25740
+b10100 ?$
+b10100 V$
+b10100 c$
+b101100 k$
+b110 n$
+b100 u$
+b0 s$
+b110 q$
+b1111 ;$
+b1111 X$
+b10100 D$
+b10100 b$
+b101100 8$
+b101100 f$
+b101100 h$
+b1111000001100000000000010100 $$
+b1111000001100000000000010100 B$
+b1111000001100000000000010100 F%
+b1000 y#
+b1000 6$
+b1000 [$
+b1000 6%
+b101100 9$
+b101100 e$
+b101100 i$
+b101100 m$
+1(%
+b1000 &%
+#25750
+08%
+b101 /%
+b0 -%
+b10100 *$
+b10100 -$
+b10100 %%
+b10100 H$
+b10100 \$
+b10100 y$
+b1000 C$
+b1000 ]$
+b1000 p$
+b10100 I$
+b10100 U$
+b10100 x$
+b11100 O$
+b10000000 N$
+b0 M$
+b0 L$
+1<$
+0w#
+1z#
+11$
+b10100 Q$
+#25759
+b101000 l$
+1E$
+1u#
+b10 5%
+1)$
+0)%
+#25760
+b101000 k$
+0E$
+0u#
+bx C$
+bx ]$
+bx p$
+0)$
+b1 5%
+b1000 @$
+b1000 `$
+b1000 a$
+b1001 K$
+b1001 W$
+b1001 w$
+bx y#
+bx 6$
+bx [$
+bx 6%
+bx '%
+bx &%
+0+%
+0(%
+b100000 P$
+b11100 S$
+b1000 4$
+b1000 _$
+b1000 t$
+b1000 z$
+b1001 v#
+b1001 /$
+b1001 ,%
+b1001 5$
+b1001 r$
+b1001 v$
+b1000100 7$
+b1000100 d$
+b1000100 o$
+0+$
+#25770
+b11101 O$
+b0 L$
+b0 M$
+b10010000 N$
+b11111000 F$
+b11111000 ^$
+b11111000 {$
+#25780
+b110100 P$
+b11101 S$
+#25800
+1E$
+1u#
+1~$
+1"$
+1)$
+bx |#
+bx |$
+bx 4%
+b101 #$
+b101 }$
+b101 3%
+1!$
+b1 5%
+b1 7%
+b101100 k$
+1+$
+#25810
+b11 @%
+b101100 >%
+b101100 {#
+b101100 :$
+b101100 j$
+bx T%
+#25820
+bx ?$
+bx V$
+bx c$
+b110000 k$
+bx n$
+bx u$
+bx s$
+bx q$
+bx ;$
+bx X$
+bx D$
+bx b$
+b110000 8$
+b110000 f$
+b110000 h$
+bx $$
+bx B$
+bx F%
+b110000 9$
+b110000 e$
+b110000 i$
+b110000 m$
+#25830
+bx #$
+bx }$
+bx 3%
+bx /%
+bx -%
+bx .%
+bx *$
+bx -$
+bx %%
+bx H$
+bx \$
+bx y$
+bx I$
+bx U$
+bx x$
+bx1xx1 O$
+b0x00x R$
+b1001 N$
+b1001 M$
+b1001 L$
+bx Q$
+#25840
+x0$
+bx @$
+bx `$
+bx a$
+bx K$
+bx W$
+bx w$
+x+%
+x(%
+b0xxxxxxx P$
+bx S$
+bx 4$
+bx _$
+bx t$
+bx z$
+bx v#
+bx /$
+bx ,%
+bx 5$
+bx r$
+bx v$
+bx 7$
+bx d$
+bx o$
+0+$
+#25850
+bx O$
+bx R$
+bx L$
+bx M$
+bx N$
+bx F$
+bx ^$
+bx {$
+#25880
+1+$
+#25920
+0+$
+#25960
+1+$
+#26000
+0+$
+#26040
+1+$
+#26080
+0+$
+#26120
+1+$
+#26160
+0+$
+#26200
+1+$
+#26240
+0+$
+#26280
+1+$
+b0xxxxxxxx ~#
+b0xxxxxxxx !%
+b0xxxxxxxx *%
+#26320
+0+$
+#26360
+1+$
+#26400
+0+$
+#26440
+1+$
+#26480
+0+$
+#26520
+1+$
+#26560
+0+$
+#26600
+1+$
+#26640
+0+$
+#26680
+1+$
+b0xxxxxxxxxxxxxxxx ~#
+b0xxxxxxxxxxxxxxxx !%
+b0xxxxxxxxxxxxxxxx *%
+#26720
+0+$
+#26760
+1+$
+#26800
+0+$
+#26840
+1+$
+#26880
+0+$
+#26920
+1+$
+#26960
+0+$
+#27000
+1+$
+#27040
+0+$
+#27080
+1+$
+b0xxxxxxxxxxxxxxxxxxxxxxxx ~#
+b0xxxxxxxxxxxxxxxxxxxxxxxx !%
+b0xxxxxxxxxxxxxxxxxxxxxxxx *%
+#27120
+0+$
+#27160
+1+$
+#27200
+0+$
+#27240
+1+$
+#27280
+0+$
+#27320
+1+$
+#27360
+0+$
+#27400
+1+$
+#27440
+0+$
+#27480
+b0 7%
+b0 5%
+1+$
+0~$
+0"$
+bx ~#
+bx !%
+bx *%
+#27520
+0+$
+#27560
+1+$
+#27600
+0+$
+#27640
+1+$
+#27680
+0+$
+#27720
+1+$
+#27760
+0+$
+#27800
+1+$
+#27840
+0+$
+#27880
+1+$
+#27920
+0+$
+#27960
+1+$
+#28000
+0+$
+#28040
+1+$
+#28080
+0+$
+#28120
+1+$
+#28160
+0+$
+#28200
+1+$
+#28240
+0+$
+#28280
+1+$
+#28320
+0+$
+#28360
+1+$
+#28400
+0+$
+#28440
+1+$
+#28480
+0+$
+#28520
+1+$
+#28560
+0+$
+#28600
+1+$
+#28640
+0+$
+#28680
+1+$
+#28720
+0+$
+#28760
+1+$
+#28800
+0+$
+#28840
+1+$
+#28880
+0+$
+#28920
+1+$
+#28960
+0+$
+#29000
+1+$
+#29040
+0+$
+#29080
+1+$
+#29120
+0+$
+#29160
+1+$
+#29200
+0+$
+#29240
+1+$
+#29280
+0+$
+#29320
+1+$
+#29360
+0+$
+#29400
+1+$
+#29440
+0+$
+#29480
+1+$
+#29520
+0+$
+#29560
+1+$
+#29600
+0+$
+#29640
+1+$
+#29680
+0+$
+#29720
+1+$
+#29760
+0+$
+#29800
+1+$
+#29840
+0+$
+#29880
+1+$
+#29920
+0+$
+#29960
+1+$
+#30000
+0+$
+#30040
+1+$
+#30080
+0+$
+#30120
+1+$
+#30160
+0+$
+#30200
+1+$
+#30240
+0+$
+#30280
+1+$
+#30320
+0+$
+#30360
+1+$
+#30400
+0+$
+#30440
+1+$
+#30480
+0+$
+#30520
+1+$
+#30560
+0+$
+#30600
+1+$
+#30640
+0+$
+#30680
+1+$
+#30720
+0+$
+#30760
+1+$
+#30800
+0+$
+#30840
+1+$
+#30880
+0+$
+#30920
+1+$
+#30960
+0+$
+#31000
+1+$
+#31040
+0+$
+#31080
+1+$
+#31120
+0+$
+#31160
+1+$
+#31200
+0+$
+#31240
+1+$
+#31280
+0+$
+#31320
+1+$
+#31360
+0+$
+#31400
+1+$
+#31440
+0+$
+#31480
+1+$
+#31520
+0+$
+#31560
+1+$
+#31600
+0+$
+#31640
+1+$
+#31680
+0+$
+#31720
+1+$
+#31760
+0+$
+#31800
+1+$
+#31840
+0+$
+#31880
+1+$
+#31920
+0+$
+#31960
+1+$
+#32000
+0+$
+#32040
+1+$
+#32080
+0+$
+#32120
+1+$
+#32160
+0+$
+#32200
+1+$
+#32240
+0+$
+#32280
+1+$
+#32320
+0+$
+#32360
+1+$
+#32400
+0+$
+#32440
+1+$
+#32480
+0+$
+#32520
+1+$
+#32560
+0+$
+#32600
+1+$
+#32640
+0+$
+#32680
+1+$
+#32720
+0+$
+#32760
+1+$
+#32800
+0+$
+#32840
+1+$
+#32880
+0+$
+#32920
+1+$
+#32960
+0+$
+#33000
+1+$
+#33040
+0+$
+#33080
+1+$
+#33120
+0+$
+#33160
+1+$
+#33200
+0+$
+#33240
+1+$
+#33280
+0+$
+#33320
+1+$
+#33360
+0+$
+#33400
+1+$
+#33440
+0+$
+#33480
+1+$
+#33520
+0+$
+#33560
+1+$
+#33600
+0+$
+#33640
+1+$
+#33680
+0+$
+#33720
+1+$
+#33760
+0+$
+#33800
+1+$
+#33840
+0+$
+#33880
+1+$
+#33920
+0+$
+#33960
+1+$
+#34000
+0+$
+#34040
+1+$
+#34080
+0+$
+#34120
+1+$
+#34160
+0+$
+#34200
+1+$
+#34240
+0+$
+#34280
+1+$
+#34320
+0+$
+#34360
+1+$
+#34400
+0+$
+#34440
+1+$
+#34480
+0+$
+#34520
+1+$
+#34560
+0+$
+#34600
+1+$
+#34640
+0+$
+#34680
+1+$
+#34720
+0+$
+#34760
+1+$
+#34800
+0+$
+#34840
+1+$
+#34880
+0+$
+#34920
+1+$
+#34960
+0+$
+#35000
+1+$
+#35040
+0+$
+#35080
+1+$
+#35120
+0+$
+#35160
+1+$
+#35200
+0+$
+#35240
+1+$
+#35280
+0+$
+#35320
+1+$
+#35360
+0+$
+#35400
+1+$
+#35440
+0+$
+#35480
+1+$
+#35520
+0+$
+#35560
+1+$
+#35600
+0+$
+#35640
+1+$
+#35680
+0+$
+#35720
+1+$
+#35760
+0+$
+#35800
+1+$
+#35840
+0+$
+#35880
+1+$
+#35920
+0+$
+#35960
+1+$
+#36000
+0+$
+#36040
+1+$
+#36080
+0+$
+#36120
+1+$
+#36160
+0+$
+#36200
+1+$
+#36240
+0+$
+#36280
+1+$
+#36320
+0+$
+#36360
+1+$
+#36400
+0+$
+#36440
+1+$
+#36480
+0+$
+#36520
+1+$
+#36560
+0+$
+#36600
+1+$
+#36640
+0+$
+#36680
+1+$
+#36720
+0+$
+#36760
+1+$
+#36800
+0+$
+#36840
+1+$
+#36880
+0+$
+#36920
+1+$
+#36960
+0+$
+#37000
+1+$
+#37040
+0+$
+#37080
+1+$
+#37120
+0+$
+#37160
+1+$
+#37200
+0+$
+#37240
+1+$
+#37280
+0+$
+#37320
+1+$
+#37360
+0+$
+#37400
+1+$
+#37440
+0+$
+#37480
+1+$
+#37520
+0+$
+#37560
+1+$
+#37600
+0+$
+#37640
+1+$
+#37680
+0+$
+#37720
+1+$
+#37760
+0+$
+#37800
+1+$
+#37840
+0+$
+#37880
+1+$
+#37920
+0+$
+#37960
+1+$
+#38000
+0+$
+#38040
+1+$
+#38080
+0+$
+#38120
+1+$
+#38160
+0+$
+#38200
+1+$
+#38240
+0+$
+#38280
+1+$
+#38320
+0+$
+#38360
+1+$
+#38400
+0+$
+#38440
+1+$
+#38480
+0+$
+#38520
+1+$
+#38560
+0+$
+#38600
+1+$
+#38640
+0+$
+#38680
+1+$
+#38720
+0+$
+#38760
+1+$
+#38800
+0+$
+#38840
+1+$
+#38880
+0+$
+#38920
+1+$
+#38960
+0+$
+#39000
+1+$
+#39040
+0+$
+#39080
+1+$
+#39120
+0+$
+#39160
+1+$
+#39200
+0+$
+#39240
+1+$
+#39280
+0+$
+#39320
+1+$
+#39360
+0+$
+#39400
+1+$
+#39440
+0+$
+#39480
+1+$
+#39520
+0+$
+#39560
+1+$
+#39600
+0+$
+#39640
+1+$
+#39680
+0+$
+#39720
+1+$
+#39760
+0+$
+#39800
+1+$
+#39840
+0+$
+#39880
+1+$
+#39920
+0+$
+#39960
+1+$
+#40000
+0+$
+#40040
+1+$
+#40050

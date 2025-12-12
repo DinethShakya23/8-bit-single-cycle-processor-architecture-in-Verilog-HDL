@@ -1,0 +1,26 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_000001dd645b6bc0 .scope module, "AND" "AND" 2 1;
+ .timescale 0 0;
+    .port_info 0 /INPUT 8 "DATA1";
+    .port_info 1 /INPUT 8 "DATA2";
+    .port_info 2 /OUTPUT 8 "and_result";
+o000001dd645b6d58 .functor BUFZ 8, C4<zzzzzzzz>; HiZ drive
+o000001dd645b6d88 .functor BUFZ 8, C4<zzzzzzzz>; HiZ drive
+L_000001dd64582b20/d .functor AND 8, o000001dd645b6d58, o000001dd645b6d88, C4<11111111>, C4<11111111>;
+L_000001dd64582b20 .delay 8 (1,1,1) L_000001dd64582b20/d;
+v000001dd64582ed0_0 .net "DATA1", 7 0, o000001dd645b6d58;  0 drivers
+v000001dd64583110_0 .net "DATA2", 7 0, o000001dd645b6d88;  0 drivers
+v000001dd6444ef00_0 .net "and_result", 7 0, L_000001dd64582b20;  1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "AND.v";

@@ -1,0 +1,26 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_0000023733b36c50 .scope module, "ADD" "ADD" 2 1;
+ .timescale 0 0;
+    .port_info 0 /INPUT 8 "DATA1";
+    .port_info 1 /INPUT 8 "DATA2";
+    .port_info 2 /OUTPUT 8 "add_result";
+o0000023733b36de8 .functor BUFZ 8, C4<zzzzzzzz>; HiZ drive
+v0000023733b02ed0_0 .net "DATA1", 7 0, o0000023733b36de8;  0 drivers
+o0000023733b36e18 .functor BUFZ 8, C4<zzzzzzzz>; HiZ drive
+v0000023733b03110_0 .net "DATA2", 7 0, o0000023733b36e18;  0 drivers
+v0000023733aeeef0_0 .net "add_result", 7 0, L_0000023733b308e0;  1 drivers
+L_0000023733b308e0 .delay 8 (2,2,2) L_0000023733b308e0/d;
+L_0000023733b308e0/d .arith/sum 8, o0000023733b36de8, o0000023733b36e18;
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "ADD.v";
