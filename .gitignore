@@ -1,0 +1,16 @@
+# Icarus Verilog / simulation artifacts
+*.out
+*.vvp
+*.vcd
+*.gtkw
+
+# Compiled C assembler + object files
+*.o
+*.exe
+CO224Assembler
+
+# Generated machine code
+*.machine
+
+# Office temp / lock files
+~$*
